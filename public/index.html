@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Credit Pay · Dashboard</title><link rel="stylesheet" href="theme.css">
+<aside><div class="logo"><b>CP</b> CREDIT PAY</div><nav>
+<a href="#dashboard">⌂ Dashboard</a><button id="profile">◎ My profile</button>
+<small>PAYMENT MANAGEMENT</small><button class="payin">＋ Pay In</button><button class="payout">↗ Payout</button>
+<a href="#plans">▣ Load Money</a><button id="calc">％ Commission calculator</button>
+<a href="#qr">▦ QR requests</a><button id="create">＋ Generate QR</button>
+<small>ACTIVITY</small><a href="#history">≡ Request history</a><button id="export">⇩ Export report</button>
+<small>ACCOUNT</small><button id="exit">↻ Reset demo</button></nav></aside>
+<div id="shade"></div><header><button id="menu" aria-label="Toggle menu">☰</button>Dashboard<span>Demo mode</span><b id="name"></b><i id="avatar">CP</i></header>
+<main id="dashboard">
+<div class="hero"><div><h1>Dashboard</h1><p>Test with sample data. No real money moves.</p></div><button class="payin">＋ Pay In</button><button class="payout">↗ Payout</button><button id="generate">＋ Generate QR</button></div>
+<div id="alert" role="status"></div>
+<div class="grid" id="totals"></div>
+<section id="qr"><div class="row"><i>▦</i><div><h2>QR requests</h2><p>Reference codes only. No payments or transfers.</p></div></div>
+<div class="grid" id="tiles"></div></section>
+<section id="plans"><h2>Load Money <em>Demo</em></h2><p>Compare sample commissions. These estimates do not change your request amount.</p><div id="cards"></div></section>
+<section id="history"><div class="row"><h2>Request history</h2><select id="filter" aria-label="Status"><option>All statuses</option><option>Pending</option><option>Approved</option><option>Rejected</option></select></div><div id="list"></div></section>
+</main>
+<dialog id="modal"><div class="row"><h2 id="title"></h2><button id="close" aria-label="Close">×</button></div><div id="body"></div></dialog>
+<script src="demo.js"></script></html>
